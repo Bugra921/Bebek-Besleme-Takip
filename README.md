@@ -1,6 +1,7 @@
 # 🍼 Bebek Besleme ve Takip (Android)
 
-[![Android CI](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![Android CI](https://github.com/Bugra921/Bebek-Besleme-Takip/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Bugra921/Bebek-Besleme-Takip/actions/workflows/android-ci.yml)
+[![Android API](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Material 3](https://img.shields.io/badge/UI-Material%203-6750A4)](https://m3.material.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -43,11 +44,9 @@ Ebeveynlerin bebeklerinin **besleme saatlerini**, **boy/kilo/baş çevresi geli�
 
 ## 📸 Ekran Görüntüleri
 
-> Ekran görüntülerini `docs/screenshots/` klasörüne ekleyerek aşağıdaki bölümü güncelleyebilirsiniz.
-
 | Besleme & Alarm | Gelişim & Grafik | Aşı Takvimi | Randevular |
 | :---: | :---: | :---: | :---: |
-| 1 | 2 | 3 | 4 |
+| <img src="docs/screenshots/1.jpeg" width="200" alt="Besleme ve Alarm Ekranı" /> | <img src="docs/screenshots/2.jpeg" width="200" alt="Gelişim ve DSÖ Grafiği" /> | <img src="docs/screenshots/3.jpeg" width="200" alt="Aşı Takvimi" /> | <img src="docs/screenshots/4.jpeg" width="200" alt="Doktor Randevuları" /> |
 
 ---
 
@@ -107,8 +106,8 @@ app/src/main/java/com/example/myapplication/
 ### Adımlar
 1. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adin>/Bebek-Besleme-Takip.git
-   cd bebek-besleme-takip-android
+   git clone https://github.com/Bugra921/Bebek-Besleme-Takip.git
+   cd Bebek-Besleme-Takip
    ```
 2. Projeyi **Android Studio** ile açın ve Gradle senkronizasyonunun tamamlanmasını bekleyin.
 3. Terminal üzerinden derlemek ve testleri çalıştırmak için:
