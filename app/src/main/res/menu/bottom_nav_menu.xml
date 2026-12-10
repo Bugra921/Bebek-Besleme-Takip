@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_feeding"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Besleme" />
+    <item
+        android:id="@+id/nav_growth"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Gelişim" />
+    <item
+        android:id="@+id/nav_vaccine"
+        android:icon="@drawable/ic_syringe"
+        android:title="Aşı Takvimi" />
+    <item
+        android:id="@+id/nav_appointment"
+        android:icon="@drawable/ic_hospital"
+        android:title="Randevular" />
+</menu>

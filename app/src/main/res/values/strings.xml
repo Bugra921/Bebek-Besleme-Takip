@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Bebek Besleme ve Takip</string>
+    <string name="tab_feeding">Besleme &amp; Alarm</string>
+    <string name="tab_growth">Profil &amp; Gelişim</string>
+    <string name="tab_vaccines">Aşı Takvimi</string>
+    <string name="tab_appointments">Randevular</string>
+
+    <string name="next_feeding_title">Sonraki Besleme Saati</string>
+    <string name="start_feeding">Beslemeye Başla</string>
+    <string name="stop_feeding">Beslemeyi Bitir &amp; Kaydet</string>
+    <string name="mark_fed_now">Şimdi Besledim</string>
+    <string name="snooze_15">15 Dk Ertele</string>
+    <string name="snooze_30">30 Dk Ertele</string>
+
+    <string name="day_interval">Gündüz Aralığı</string>
+    <string name="night_interval">Gece Aralığı</string>
+
+    <string name="baby_profile">Bebek Profili</string>
+    <string name="edit_profile">Profili Düzenle</string>
+    <string name="growth_records">Gelişim Ölçümleri (Boy &amp; Kilo)</string>
+    <string name="add_growth_record">Yeni Ölçüm Ekle</string>
+
+    <string name="tc_vaccines">T.C. Sağlık Bakanlığı Aşı Takvimi</string>
+    <string name="vaccine_completed">Yapıldı</string>
+    <string name="vaccine_pending">Bekliyor</string>
+</resources>
